@@ -1,0 +1,232 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+
+/* INICIO DO HEADER */
+body{
+    margin: 0 ;
+   
+}
+.header{
+    background-color: black;
+    border-bottom: 3px solid #e3b062;
+}
+
+.navbar{
+
+    list-style: none;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: yellow;
+    width: 400px;
+}
+.titulo{
+    color: #32b9cd;
+}
+
+.navbar a{
+    color:#e3b062
+}
+
+.header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+
+
+
+}
+
+.agora a{
+    color:white;
+    font-weight: bold;
+}
+    /* FIM DO HEADER */
+/* COMECO DO BANNER */
+.banner{
+    background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    height: 500px;
+    background-size: cover;
+}
+.banner .container{
+    display: flex;
+    margin:0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.banner .container p{
+    color: white;
+    width: 150px;
+    font-size: 25px;
+}
+.banner .container span{
+    font-weight: bold;
+}
+
+/* FIM DO BANNER */
+/* SOCIAL INICIO */
+.social{
+    height: 400px;
+    width: 100%;
+    background-color: azure;
+}
+
+.social .container{
+    display: flex;
+    justify-content: center;
+    align-self:  center;
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.boxes{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.boxes img{
+    height: 50%;
+    width: 50%;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    width: 250px;
+}
+/* FIM SOCIAL */
+
+/* INICIO FOOTER */
+.footer{
+    background-color: #32b9cd;
+}
+.footer .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px 0;
+}
+
+/* FOOTER FIM */
+/* 
+INICIO LOGIN
+INICIO LOGIN BODY */
+.login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
+    background-size: cover;
+    height: 550px;
+}
+.login .container{
+    
+    border-radius: 15px;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-items: center;
+
+}
+.login .container .card-login{
+    display: flex;
+    justify-items: center;
+    flex-direction: column;
+    align-items: center;
+    height: 300px;
+    width: 100vh;
+    background-color: #e5e5e5;
+    border-radius: 15px;
+}
+.login .container .card-login h2{
+    color: #e44e72;
+    font-weight: bold;
+}
+
+.login .container .card-login .formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.login .container .card-login .formulario .campo{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    align-items: flex-start;
+    span{
+        color: #e44e72;
+        font-weight: bold;
+
+    }
+    input{
+        height: 25px;
+        width: 350px;
+        border-radius: 5px;
+        border-style: solid;
+        border-color: #32b9cd;
+    }
+  
+}
+  button{
+        width: 150px;
+        border-radius: 10px;
+        border: none;
+        background-color: #ef135b;
+        height: 30px;
+        color: white;
+        font-size: 15px;
+    }
+
+
+/* FIM LOGIN BODY */
+/* 'INICIO CADASTRO BODY' */
+
+.login .container .card-cadastro{
+    display: flex;
+    flex-direction: column;
+    width: 100vh;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    background-color: #e5e5e5;
+    border-radius: 15px;
+}
+.login .container .card-cadastro .formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.login .container .card-cadastro h2{
+    color: #e44e72;
+    font-weight: bold;
+}
+
+.login .container .card-cadastro .formulario .campo{
+    display: flex;
+    flex-direction: column;
+    input{
+        width: 350px;
+        height: 25px;
+        border-radius: 10px;
+        border-style: solid;
+        border-color:#32b9cd;
+    }
+    margin: 10px;
+    span{
+        color: #e44e72;
+        font-weight: bold;
+    }
+}
